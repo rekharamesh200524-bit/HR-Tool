@@ -1,0 +1,67 @@
+.vacancy-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.vacancy-table th,
+.vacancy-table td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.vacancy-table tr:hover {
+    background-color: #f9f9f9;
+}
+.skill-suggestions {
+    border: 1px solid #ccc;
+    max-width: 300px;
+    background: #fff;
+}
+
+.skill-suggestions div {
+    padding: 6px;
+    cursor: pointer;
+}
+
+.skill-suggestions div:hover {
+    background: #eef5ff;
+}
+
+.selected-skills {
+    margin-top: 8px;
+}
+
+.selected-skills span {
+    display: inline-block;
+    background: #e3f2fd;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.status-open { color: green; font-weight: bold; }
+.status-draft { color: gray; }
+.status-hold { color: orange; }
+.status-closed { color: red; }
+.pagination-wrapper {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pagination li {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.pagination a,
+.pagination span {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+}
+
+.pagination .active span {
+    background: #007bff;
+    color: #fff;
+    border-color: #007bff;
+}

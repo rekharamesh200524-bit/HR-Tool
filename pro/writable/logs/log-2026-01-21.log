@@ -1,0 +1,123 @@
+CRITICAL - 2026-01-21 11:08:03 --> ErrorException: Undefined variable $id
+[Method: GET, Route: vacancy/edit/1]
+in APPPATH\Modules\Vacancy\Views\edit.php on line 5.
+ 1 APPPATH\Modules\Vacancy\Views\edit.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\edit.php', 5)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('App\\Modules\\Vacancy\\Views\\edit', [], true)
+ 5 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(53): view('App\\Modules\\Vacancy\\Views\\edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:07:41 --> ErrorException: Undefined variable $filters
+[Method: GET, Route: vacancy]
+in APPPATH\Modules\Vacancy\Views\list.php on line 73.
+ 1 APPPATH\Modules\Vacancy\Views\list.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $filters', 'C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\list.php', 73)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\list.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('App\\Modules\\Vacancy\\Views\\list', [], true)
+ 5 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(33): view('App\\Modules\\Vacancy\\Views\\list', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:07:52 --> ErrorException: Undefined variable $filters
+[Method: GET, Route: vacancy]
+in APPPATH\Modules\Vacancy\Views\list.php on line 73.
+ 1 APPPATH\Modules\Vacancy\Views\list.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $filters', 'C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\list.php', 73)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\list.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('App\\Modules\\Vacancy\\Views\\list', [], true)
+ 5 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(33): view('App\\Modules\\Vacancy\\Views\\list', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:08:07 --> ErrorException: Undefined variable $filters
+[Method: GET, Route: vacancy]
+in APPPATH\Modules\Vacancy\Views\list.php on line 73.
+ 1 APPPATH\Modules\Vacancy\Views\list.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $filters', 'C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\list.php', 73)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\list.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('App\\Modules\\Vacancy\\Views\\list', [], true)
+ 5 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(33): view('App\\Modules\\Vacancy\\Views\\list', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:10:42 --> TypeError: implode(): Argument #2 ($array) must be of type ?array, string given
+[Method: POST, Route: vacancy/store]
+in APPPATH\Modules\Vacancy\Controllers\VacancyController.php on line 58.
+ 1 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(58): implode(',', 'React,Laravel')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:14:26 --> TypeError: implode(): Argument #2 ($array) must be of type ?array, string given
+[Method: POST, Route: vacancy/store]
+in APPPATH\Modules\Vacancy\Controllers\VacancyController.php on line 59.
+ 1 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(59): implode(',', 'REST API')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:15:35 --> ErrorException: Undefined variable $id
+[Method: GET, Route: vacancy/edit/1]
+in APPPATH\Modules\Vacancy\Views\edit.php on line 5.
+ 1 APPPATH\Modules\Vacancy\Views\edit.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\edit.php', 5)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('App\\Modules\\Vacancy\\Views\\edit', [], true)
+ 5 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(77): view('App\\Modules\\Vacancy\\Views\\edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:15:57 --> ErrorException: Undefined variable $id
+[Method: GET, Route: vacancy/edit/1]
+in APPPATH\Modules\Vacancy\Views\edit.php on line 5.
+ 1 APPPATH\Modules\Vacancy\Views\edit.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\edit.php', 5)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\app\\Modules\\Vacancy\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('App\\Modules\\Vacancy\\Views\\edit', [], true)
+ 5 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(77): view('App\\Modules\\Vacancy\\Views\\edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
+CRITICAL - 2026-01-21 13:17:50 --> TypeError: implode(): Argument #2 ($array) must be of type ?array, string given
+[Method: POST, Route: vacancy/store]
+in APPPATH\Modules\Vacancy\Controllers\VacancyController.php on line 59.
+ 1 APPPATH\Modules\Vacancy\Controllers\VacancyController.php(59): implode(',', 'React')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Modules\Vacancy\Controllers\VacancyController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Modules\Vacancy\Controllers\VacancyController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp81\\htdocs\\Hr_Tool\\pro\\public\\index.php')
